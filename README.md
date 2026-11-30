@@ -30,7 +30,9 @@ Paths are relative to the catalog's own URL. A pack holds 3–30 stickers, as Wh
 
 ## Licence and attribution
 
-All artwork in `packs/` is from [OpenMoji](https://openmoji.org) 17.0.0 — the open-source emoji and
+**Romantic Couple** (`packs/romantic-couple/`): original artwork made for the Sticker Maker app by its developer with an AI image generator, cut from the sheet and given a white sticker outline. Not covered by the OpenMoji licence below; all rights reserved by the developer.
+
+**All other packs:** the artwork is from [OpenMoji](https://openmoji.org) 17.0.0 — the open-source emoji and
 icon project — licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 The images were cropped, resized to 512×512, given a white sticker outline and converted to WebP.
 These adapted stickers are shared under the same licence, CC BY-SA 4.0.

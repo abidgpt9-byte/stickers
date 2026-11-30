@@ -1,8 +1,129 @@
 {
   "version": 1,
   "license": "CC BY-SA 4.0",
-  "attribution": "Emoji artwork by OpenMoji (openmoji.org), licensed CC BY-SA 4.0. Resized and given a white sticker outline.",
+  "attribution": "Romantic Couple: original artwork made for the Sticker Maker app with an AI image generator. All other packs: emoji artwork by OpenMoji (openmoji.org), licensed CC BY-SA 4.0, resized and given a white sticker outline.",
   "packs": [
+    {
+      "id": "romantic-couple",
+      "name": "Romantic Couple",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/romantic-couple/tray.png",
+      "stickers": [
+        {
+          "image": "packs/romantic-couple/01.webp",
+          "emojis": [
+            "🤗",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/02.webp",
+          "emojis": [
+            "😘",
+            "💋"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/03.webp",
+          "emojis": [
+            "💑",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/04.webp",
+          "emojis": [
+            "🌹",
+            "💐"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/05.webp",
+          "emojis": [
+            "☕",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/06.webp",
+          "emojis": [
+            "😴",
+            "💤"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/07.webp",
+          "emojis": [
+            "😂",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/08.webp",
+          "emojis": [
+            "😤",
+            "🤗"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/09.webp",
+          "emojis": [
+            "😘",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/10.webp",
+          "emojis": [
+            "🍿",
+            "🎬"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/11.webp",
+          "emojis": [
+            "🥰",
+            "😆"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/12.webp",
+          "emojis": [
+            "🌙",
+            "😴"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/13.webp",
+          "emojis": [
+            "📱",
+            "💌"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/14.webp",
+          "emojis": [
+            "🥺",
+            "💭"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/15.webp",
+          "emojis": [
+            "😚",
+            "💋"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple/16.webp",
+          "emojis": [
+            "👋",
+            "😊"
+          ]
+        }
+      ]
+    },
     {
       "id": "happy-faces",
       "name": "Happy Faces",
