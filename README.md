@@ -5,6 +5,18 @@ Sticker packs served to the Sticker Maker app through GitHub Pages.
 - Catalog: `catalog.json` (the app reads this first)
 - Packs: `packs/<pack-id>/` with `tray.png` (96×96) and `01.webp` … `30.webp` (512×512, under 100 KB each)
 
+## Making packs
+
+Needs Python 3 with Pillow (`pip install Pillow`).
+
+- Cut an AI sticker sheet (white background, even grid) into stickers:
+  `python tools/cut_sheet.py sheet.png out/ 4x4`
+- Add those stickers as a pack (position 0 = first in the app):
+  `python tools/add_pack.py . out/ my-pack "My Pack" "Sticker Maker" 0 "🤗|😘|..."` (one emoji group per sticker, `,` between emoji)
+- `tools/build_packs.py` rebuilds the 10 OpenMoji packs from the OpenMoji release.
+
+Then commit and push; GitHub Pages publishes the new catalog within a few minutes.
+
 ## catalog.json format
 
 ```json
