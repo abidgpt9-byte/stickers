@@ -13,7 +13,7 @@ Needs Python 3 with Pillow (`pip install Pillow`).
   `python tools/cut_sheet.py sheet.png out/ 4x4`
 - Add those stickers as a pack (position 0 = first in the app):
   `python tools/add_pack.py . out/ my-pack "My Pack" "Sticker Maker" 0 "🤗|😘|..."` (one emoji group per sticker, `,` between emoji)
-- `tools/build_packs.py` rebuilds the 10 OpenMoji packs from the OpenMoji release.
+- `tools/build_packs.py` can rebuild emoji packs from the OpenMoji release (CC BY-SA 4.0); those packs were removed on 2026-12-01 and are not published.
 
 Then commit and push; GitHub Pages publishes the new catalog within a few minutes.
 
@@ -24,13 +24,13 @@ Then commit and push; GitHub Pages publishes the new catalog within a few minute
   "version": 1,
   "packs": [
     {
-      "id": "happy-faces",
-      "name": "Happy Faces",
-      "publisher": "OpenMoji (CC BY-SA 4.0)",
+      "id": "romantic-couple",
+      "name": "Romantic Couple",
+      "publisher": "Sticker Maker",
       "animated": false,
-      "tray": "packs/happy-faces/tray.png",
+      "tray": "packs/romantic-couple/tray.png",
       "stickers": [
-        { "image": "packs/happy-faces/01.webp", "emojis": ["😀"], "name": "grinning face" }
+        { "image": "packs/romantic-couple/01.webp", "emojis": ["🥰"], "name": "hug" }
       ]
     }
   ]
@@ -42,9 +42,6 @@ Paths are relative to the catalog's own URL. A pack holds 3–30 stickers, as Wh
 
 ## Licence and attribution
 
-**Romantic Couple** (`packs/romantic-couple/`): original artwork made for the Sticker Maker app by its developer with an AI image generator, cut from the sheet and given a white sticker outline. Not covered by the OpenMoji licence below; all rights reserved by the developer.
+**Romantic Couple** (`packs/romantic-couple/`): original artwork made for the Sticker Maker app by its developer with an AI image generator, cut from the sheet and given a white sticker outline. All rights reserved by the developer.
 
-**All other packs:** the artwork is from [OpenMoji](https://openmoji.org) 17.0.0 — the open-source emoji and
-icon project — licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
-The images were cropped, resized to 512×512, given a white sticker outline and converted to WebP.
-These adapted stickers are shared under the same licence, CC BY-SA 4.0.
+The OpenMoji emoji packs (CC BY-SA 4.0) that were published here earlier were removed on 2026-12-01.
