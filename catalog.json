@@ -4,6 +4,611 @@
   "attribution": "Original artwork made for the Sticker Maker app with an AI image generator.",
   "packs": [
     {
+      "id": "romantic-couple-3",
+      "name": "Romantic Couple 3",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/romantic-couple-3/tray.png",
+      "stickers": [
+        {
+          "image": "packs/romantic-couple-3/01.webp",
+          "emojis": [
+            "🌸",
+            "😊"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/02.webp",
+          "emojis": [
+            "🎧",
+            "🎶"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/03.webp",
+          "emojis": [
+            "💃",
+            "✨"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/04.webp",
+          "emojis": [
+            "🤴",
+            "😳"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/05.webp",
+          "emojis": [
+            "🤞",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/06.webp",
+          "emojis": [
+            "🎁",
+            "😍"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/07.webp",
+          "emojis": [
+            "🍦",
+            "😋"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/08.webp",
+          "emojis": [
+            "🍪",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/09.webp",
+          "emojis": [
+            "🥺",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/10.webp",
+          "emojis": [
+            "🙈",
+            "😊"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/11.webp",
+          "emojis": [
+            "🚲",
+            "💞"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/12.webp",
+          "emojis": [
+            "🥰",
+            "💭"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/13.webp",
+          "emojis": [
+            "😳",
+            "💇"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/14.webp",
+          "emojis": [
+            "🎂",
+            "🎉"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/15.webp",
+          "emojis": [
+            "🤗",
+            "💗"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-3/16.webp",
+          "emojis": [
+            "💖",
+            "🙌"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-girl",
+      "name": "Sweet Girl",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/sweet-girl/tray.png",
+      "stickers": [
+        {
+          "image": "packs/sweet-girl/01.webp",
+          "emojis": [
+            "🤗",
+            "💗"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/02.webp",
+          "emojis": [
+            "😘",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/03.webp",
+          "emojis": [
+            "💐",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/04.webp",
+          "emojis": [
+            "💌",
+            "😊"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/05.webp",
+          "emojis": [
+            "🫶",
+            "😄"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/06.webp",
+          "emojis": [
+            "🥰",
+            "💭"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/07.webp",
+          "emojis": [
+            "💃",
+            "✨"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/08.webp",
+          "emojis": [
+            "🧁",
+            "😋"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/09.webp",
+          "emojis": [
+            "🌹",
+            "😉"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/10.webp",
+          "emojis": [
+            "☕",
+            "😌"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/11.webp",
+          "emojis": [
+            "😳",
+            "☺️"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/12.webp",
+          "emojis": [
+            "🧸",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/13.webp",
+          "emojis": [
+            "🎈",
+            "💖"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/14.webp",
+          "emojis": [
+            "🎁",
+            "😮"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/15.webp",
+          "emojis": [
+            "😴",
+            "🌙"
+          ]
+        },
+        {
+          "image": "packs/sweet-girl/16.webp",
+          "emojis": [
+            "💖",
+            "😉"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "love-words",
+      "name": "Love Words",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/love-words/tray.png",
+      "stickers": [
+        {
+          "image": "packs/love-words/01.webp",
+          "emojis": [
+            "❤️",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/love-words/02.webp",
+          "emojis": [
+            "😘",
+            "💋"
+          ]
+        },
+        {
+          "image": "packs/love-words/03.webp",
+          "emojis": [
+            "♾️",
+            "💞"
+          ]
+        },
+        {
+          "image": "packs/love-words/04.webp",
+          "emojis": [
+            "💌",
+            "😊"
+          ]
+        },
+        {
+          "image": "packs/love-words/05.webp",
+          "emojis": [
+            "🌹",
+            "😍"
+          ]
+        },
+        {
+          "image": "packs/love-words/06.webp",
+          "emojis": [
+            "🧁",
+            "😋"
+          ]
+        },
+        {
+          "image": "packs/love-words/07.webp",
+          "emojis": [
+            "🤗",
+            "💗"
+          ]
+        },
+        {
+          "image": "packs/love-words/08.webp",
+          "emojis": [
+            "😘",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/love-words/09.webp",
+          "emojis": [
+            "🥺",
+            "☺️"
+          ]
+        },
+        {
+          "image": "packs/love-words/10.webp",
+          "emojis": [
+            "💭",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/love-words/11.webp",
+          "emojis": [
+            "🍯",
+            "😄"
+          ]
+        },
+        {
+          "image": "packs/love-words/12.webp",
+          "emojis": [
+            "😇",
+            "✨"
+          ]
+        },
+        {
+          "image": "packs/love-words/13.webp",
+          "emojis": [
+            "🫶",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/love-words/14.webp",
+          "emojis": [
+            "💐",
+            "😍"
+          ]
+        },
+        {
+          "image": "packs/love-words/15.webp",
+          "emojis": [
+            "🧸",
+            "💖"
+          ]
+        },
+        {
+          "image": "packs/love-words/16.webp",
+          "emojis": [
+            "🤗",
+            "💝"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moody-girl",
+      "name": "Moody Girl",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/moody-girl/tray.png",
+      "stickers": [
+        {
+          "image": "packs/moody-girl/01.webp",
+          "emojis": [
+            "🙅‍♀️",
+            "😤"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/02.webp",
+          "emojis": [
+            "😠",
+            "💢"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/03.webp",
+          "emojis": [
+            "✋",
+            "😡"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/04.webp",
+          "emojis": [
+            "🤨",
+            "❓"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/05.webp",
+          "emojis": [
+            "😤",
+            "💢"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/06.webp",
+          "emojis": [
+            "😠",
+            "🛑"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/07.webp",
+          "emojis": [
+            "👉",
+            "😒"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/08.webp",
+          "emojis": [
+            "🤷‍♀️",
+            "😒"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/09.webp",
+          "emojis": [
+            "❓",
+            "😩"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/10.webp",
+          "emojis": [
+            "😑",
+            "🙄"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/11.webp",
+          "emojis": [
+            "😾",
+            "😔"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/12.webp",
+          "emojis": [
+            "😒",
+            "💜"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/13.webp",
+          "emojis": [
+            "😢",
+            "😞"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/14.webp",
+          "emojis": [
+            "🙉",
+            "😑"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/15.webp",
+          "emojis": [
+            "🌧️",
+            "😤"
+          ]
+        },
+        {
+          "image": "packs/moody-girl/16.webp",
+          "emojis": [
+            "👋",
+            "😒"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "couple-fights",
+      "name": "Couple Fights",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/couple-fights/tray.png",
+      "stickers": [
+        {
+          "image": "packs/couple-fights/01.webp",
+          "emojis": [
+            "🙏",
+            "😔"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/02.webp",
+          "emojis": [
+            "⌚",
+            "😠"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/03.webp",
+          "emojis": [
+            "🍿",
+            "😤"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/04.webp",
+          "emojis": [
+            "✋",
+            "😅"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/05.webp",
+          "emojis": [
+            "😬",
+            "💥"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/06.webp",
+          "emojis": [
+            "😤",
+            "🧁"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/07.webp",
+          "emojis": [
+            "📱",
+            "😠"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/08.webp",
+          "emojis": [
+            "🍿",
+            "😱"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/09.webp",
+          "emojis": [
+            "🙅‍♀️",
+            "✋"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/10.webp",
+          "emojis": [
+            "🍟",
+            "👉"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/11.webp",
+          "emojis": [
+            "🎶",
+            "🙉"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/12.webp",
+          "emojis": [
+            "💦",
+            "😠"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/13.webp",
+          "emojis": [
+            "😒",
+            "❓"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/14.webp",
+          "emojis": [
+            "✋",
+            "🏃‍♀️"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/15.webp",
+          "emojis": [
+            "👋",
+            "😤"
+          ]
+        },
+        {
+          "image": "packs/couple-fights/16.webp",
+          "emojis": [
+            "💐",
+            "🤔"
+          ]
+        }
+      ]
+    },
+    {
       "id": "romantic-couple-2",
       "name": "Romantic Couple 2",
       "publisher": "Sticker Maker",
