@@ -4,6 +4,127 @@
   "attribution": "Original artwork made for the Sticker Maker app with an AI image generator.",
   "packs": [
     {
+      "id": "romantic-couple-2",
+      "name": "Romantic Couple 2",
+      "publisher": "Sticker Maker",
+      "animated": false,
+      "tray": "packs/romantic-couple-2/tray.png",
+      "stickers": [
+        {
+          "image": "packs/romantic-couple-2/01.webp",
+          "emojis": [
+            "💍",
+            "😍"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/02.webp",
+          "emojis": [
+            "☔",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/03.webp",
+          "emojis": [
+            "🫶",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/04.webp",
+          "emojis": [
+            "🤗",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/05.webp",
+          "emojis": [
+            "🥤",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/06.webp",
+          "emojis": [
+            "😤",
+            "🌹"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/07.webp",
+          "emojis": [
+            "😆",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/08.webp",
+          "emojis": [
+            "😌",
+            "💞"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/09.webp",
+          "emojis": [
+            "😝",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/10.webp",
+          "emojis": [
+            "🌙",
+            "😴"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/11.webp",
+          "emojis": [
+            "🎈",
+            "❤️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/12.webp",
+          "emojis": [
+            "😴",
+            "🥰"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/13.webp",
+          "emojis": [
+            "🙌",
+            "💕"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/14.webp",
+          "emojis": [
+            "❄️",
+            "🧣"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/15.webp",
+          "emojis": [
+            "🤳",
+            "✌️"
+          ]
+        },
+        {
+          "image": "packs/romantic-couple-2/16.webp",
+          "emojis": [
+            "🤗",
+            "💖"
+          ]
+        }
+      ]
+    },
+    {
       "id": "romantic-couple",
       "name": "Romantic Couple",
       "publisher": "Sticker Maker",
